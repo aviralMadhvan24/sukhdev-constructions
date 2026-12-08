@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Sukhdev</title>
+<meta name="description" content="Contact Sukhdev for property purchase, land sale valuation or a construction quote. Office on Main Market Road, Shanti Nagar. Call, email or WhatsApp us.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23e0b25f'/><text x='50' y='70' font-size='62' font-family='Georgia' text-anchor='middle' fill='%23140f05'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- preloader -->
+<div id="loader">
+  <div class="center">
+    <div class="loader-mark">SUKHDEV</div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+</div>
+
+<div id="progress"></div>
+<div id="glow"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">S</span>
+      <span class="brand-txt"><b>SUKHDEV</b><span>Property &amp; Build</span></span>
+    </a>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="properties.html">Properties &amp; Land</a>
+      <a href="construction.html">Construction</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn--gold" href="contact.html">Book a Site Visit
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer">
+  <a href="index.html">Home</a>
+  <a href="properties.html">Properties &amp; Land</a>
+  <a href="construction.html">Construction</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+
+<!-- ===== PAGE HERO ===== -->
+<section class="phero">
+  <div class="grid-lines"></div>
+  <div class="noise"></div>
+  <div class="blob blob--gold" style="width:520px;height:520px;top:-200px;right:-120px"></div>
+  <div class="blob blob--blue" style="width:420px;height:420px;bottom:-240px;left:-140px"></div>
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a><i>/</i><span>Contact</span></div>
+    <h1>Let's <span class="serif grad-text">talk.</span></h1>
+    <p class="lead">Buying a plot, selling land, or building a home — tell us the basics and the right person will call you back, usually the same day.</p>
+  </div>
+</section>
+
+<!-- ===== FORM + DETAILS ===== -->
+<section class="section">
+  <div class="wrap">
+    <div class="split" style="gap:48px;align-items:start">
+
+      <div data-reveal="left">
+        <span class="eyebrow">Enquiry Form</span>
+        <h2 style="margin-bottom:26px">Tell us what you <span class="serif gold">need</span></h2>
+
+        <div class="form-shell">
+          <form id="enquiry" novalidate>
+            <div class="grid g2" style="gap:0 18px">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="+91 ..." required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email <span style="text-transform:none;letter-spacing:0">(optional)</span></label>
+              <input id="email" name="email" type="email" placeholder="you@example.com">
+            </div>
+
+            <div class="grid g2" style="gap:0 18px">
+              <div class="field">
+                <label for="intent">I want to</label>
+                <select id="intent" name="intent" required>
+                  <option value="">Select one</option>
+                  <option>Buy a residential plot</option>
+                  <option>Buy agricultural land</option>
+                  <option>Buy a flat / villa / house</option>
+                  <option>Buy commercial space</option>
+                  <option>Sell my land or property</option>
+                  <option>Build / renovate (construction)</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="budget">Budget range</label>
+                <select id="budget" name="budget">
+                  <option value="">Select one</option>
+                  <option>Under ₹20 lakh</option>
+                  <option>₹20 – 50 lakh</option>
+                  <option>₹50 lakh – 1 crore</option>
+                  <option>₹1 – 2 crore</option>
+                  <option>Above ₹2 crore</option>
+                  <option>Not decided yet</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="locality">Preferred locality / site address</label>
+              <input id="locality" name="locality" type="text" placeholder="e.g. Sector 7, Ring Road">
+            </div>
+
+            <div class="field">
+              <label for="msg">Details</label>
+              <textarea id="msg" name="msg" placeholder="Plot size, number of floors, timeline, or anything else we should know."></textarea>
+            </div>
+
+            <button class="btn btn--gold btn--lg" type="submit" style="width:100%;justify-content:center">
+              Send Enquiry
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <div class="form-ok" id="formOk">Thank you. Your enquiry has been noted — we will call you back shortly.</div>
+            <p class="form-note">We never share your number with third parties. For an instant reply, message us on WhatsApp.</p>
+          </form>
+        </div>
+      </div>
+
+      <div data-reveal="right">
+        <span class="eyebrow">Reach Us</span>
+        <h2 style="margin-bottom:26px">Office &amp; <span class="serif gold">direct lines</span></h2>
+
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <a class="ctile" href="tel:+919876543210">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h3l2 5-2.5 1.5a12 12 0 006 6L15 13l5 2v3a2 2 0 01-2.2 2A16 16 0 013 5.2A2 2 0 015 3z"/></svg></span>
+            <div><span>Sales &amp; site visits</span><b>+91 98765 43210</b></div>
+          </a>
+          <a class="ctile" href="tel:+919876500000">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 6l4 4-9 9H5v-4z"/><path d="M16 4l4 4"/></svg></span>
+            <div><span>Construction desk</span><b>+91 98765 00000</b></div>
+          </a>
+          <a class="ctile" href="mailto:hello@sukhdev.in">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <div><span>Email</span><b>hello@sukhdev.in</b></div>
+          </a>
+          <a class="ctile" href="https://wa.me/919876543210">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 2a8 8 0 11-4.1 14.9l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0112 4z"/></svg></span>
+            <div><span>WhatsApp</span><b>Message us any time</b></div>
+          </a>
+          <div class="ctile">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <div><span>Office</span><b>Sukhdev Estates, Plot 14,<br>Main Market Road, Shanti Nagar — 000001</b></div>
+          </div>
+          <div class="ctile">
+            <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg></span>
+            <div><span>Working hours</span><b>Mon – Sat · 9:30 AM – 7:30 PM<br>Sunday site visits on appointment</b></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAP / DIRECTIONS ===== -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="visual" style="aspect-ratio:21/9" data-reveal="zoom">
+      <svg viewBox="0 0 800 340" fill="none" style="width:100%">
+        <rect width="800" height="340" fill="#0b1016"/>
+        <g stroke="#1e2733" stroke-width="18">
+          <path d="M0 110h800M0 240h800M180 0v340M470 0v340M650 0v340"/>
+        </g>
+        <g stroke="#e0b25f" stroke-opacity=".32" stroke-width="2" stroke-dasharray="8 10">
+          <path d="M0 175h800M320 0v340"/>
+        </g>
+        <g fill="#131a24">
+          <rect x="30" y="20" width="120" height="70" rx="4"/><rect x="210" y="20" width="80" height="70" rx="4"/>
+          <rect x="520" y="20" width="100" height="70" rx="4"/><rect x="690" y="20" width="80" height="70" rx="4"/>
+          <rect x="30" y="130" width="120" height="90" rx="4"/><rect x="520" y="130" width="100" height="90" rx="4"/>
+          <rect x="30" y="265" width="120" height="55" rx="4"/><rect x="210" y="265" width="90" height="55" rx="4"/>
+          <rect x="500" y="265" width="130" height="55" rx="4"/><rect x="690" y="265" width="80" height="55" rx="4"/>
+        </g>
+        <rect x="340" y="130" width="110" height="90" rx="5" fill="#e0b25f" fill-opacity=".14" stroke="#e0b25f" stroke-opacity=".7"/>
+        <circle cx="395" cy="175" r="9" fill="#e0b25f"/>
+        <circle cx="395" cy="175" r="22" fill="none" stroke="#e0b25f" stroke-opacity=".5"/>
+        <circle cx="395" cy="175" r="38" fill="none" stroke="#e0b25f" stroke-opacity=".22"/>
+        <text x="340" y="112" fill="#e0b25f" font-size="15" font-family="Outfit,sans-serif" letter-spacing="2">SUKHDEV ESTATES</text>
+        <text x="16" y="200" fill="#5c6676" font-size="13" font-family="Outfit,sans-serif">MAIN MARKET ROAD</text>
+        <text x="500" y="258" fill="#5c6676" font-size="13" font-family="Outfit,sans-serif">BUS STAND 400 m</text>
+      </svg>
+    </div>
+    <p class="form-note center" style="margin-top:18px">Opposite the old post office, first floor above Sharma Hardware. Parking available in the lane behind.</p>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section" style="background:var(--bg-2);border-block:1px solid var(--line)">
+  <div class="wrap" style="max-width:880px">
+    <div class="center" style="margin-bottom:40px" data-reveal>
+      <span class="eyebrow">Good to Know</span>
+      <h2>Common <span class="serif gold">questions</span></h2>
+    </div>
+    <div data-reveal>
+      <div class="acc-item">
+        <button class="acc-q">Do you charge a brokerage? <i></i></button>
+        <div class="acc-a"><p>On resale transactions we charge a standard one per cent from each side, disclosed in writing before any visit. On our own layout plots and construction contracts there is no brokerage at all.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q">Can you help with a home loan? <i></i></button>
+        <div class="acc-a"><p>Yes. We coordinate with several nationalised and private banks, prepare the valuation file and follow the sanction through. The loan is strictly between you and the bank — we take no commission from lenders.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q">Are site visits free? <i></i></button>
+        <div class="acc-a"><p>Completely. Weekend visits are grouped and we arrange transport from the office for plots within forty kilometres. Documents and measurement sheets are carried along so you can verify on the spot.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q">I am an NRI buyer. Can this be done remotely? <i></i></button>
+        <div class="acc-a"><p>Yes, through a registered power of attorney. We have completed several such transactions with video site walkthroughs, digitally shared document sets and registry handled by your appointed representative.</p></div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-q">How quickly can a deal close? <i></i></button>
+        <div class="acc-a"><p>With documents in order and funds ready, agreement to registry typically takes two to three weeks. Bank-funded purchases take four to six weeks depending on sanction speed.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="section">
+  <div class="wrap">
+    <div class="cta" data-reveal="zoom">
+      <span class="eyebrow" style="justify-content:center">Prefer Talking?</span>
+      <h2>One call is usually <span class="serif gold">enough.</span></h2>
+      <p class="lead" style="margin:0 auto 28px">No pressure, no scripted pitch. Tell us the plan and we will tell you honestly whether we are the right fit.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center">
+        <a class="btn btn--gold btn--lg" href="tel:+919876543210">Call +91 98765 43210</a>
+        <a class="btn btn--wa btn--lg" href="https://wa.me/919876543210">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-col">
+        <a class="brand" href="index.html" style="margin-bottom:18px">
+          <span class="brand-mark">S</span>
+          <span class="brand-txt"><b>SUKHDEV</b><span>Property &amp; Build</span></span>
+        </a>
+        <p style="max-width:34ch">Property selling, land selling and turnkey construction under one roof since 2009. Clear titles, fixed quotes, delivered work.</p>
+        <div class="socials">
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 2a8 8 0 11-4.1 14.9l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0112 4zm-3 4c-.3 0-.7.1-1 .5-.4.4-.9 1-.9 2s.7 2 1 2.4c.3.4 1.9 3 4.7 4.1 2.3.9 2.8.7 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.4-1.6-1.6-1.9-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.1-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.1C16.4 4 15.5 4 14.5 4c-2.3 0-3.9 1.4-3.9 4.1v2.7H7.8V14h2.8v8z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8C22 15.2 22 12 22 12s0-3.2-.4-4.8zM10 15.5v-7l6 3.5z"/></svg></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Properties &amp; Land</a></li>
+          <li><a href="construction.html">Construction</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="properties.html">Residential plots</a></li>
+          <li><a href="properties.html">Agricultural land</a></li>
+          <li><a href="properties.html">Flats &amp; villas</a></li>
+          <li><a href="construction.html">Turnkey construction</a></li>
+          <li><a href="construction.html">Renovation</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Reach Us</h4>
+        <ul>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:hello@sukhdev.in">hello@sukhdev.in</a></li>
+          <li><p>Sukhdev Estates, Plot 14,<br>Main Market Road,<br>Shanti Nagar — 000001</p></li>
+          <li><p>Mon–Sat · 9:30 AM – 7:30 PM</p></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span data-year>2026</span> Sukhdev Property &amp; Build. All rights reserved.</span>
+      <span>Built for clarity. Figures and listings are indicative.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/919876543210" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 2a8 8 0 11-4.1 14.9l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0112 4zm-3 4c-.3 0-.7.1-1 .5-.4.4-.9 1-.9 2s.7 2 1 2.4c.3.4 1.9 3 4.7 4.1 2.3.9 2.8.7 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.4-1.6-1.6-1.9-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.1-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
